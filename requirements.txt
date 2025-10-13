@@ -4,7 +4,7 @@ google-auth-oauthlib==1.2.2
 google-auth-httplib2==0.2.0
 
 # Date parsing
-isodate==0.6.1
+isodate==0.7.2
 
 # Web server (будем использовать позже)
 flask==3.1.2
