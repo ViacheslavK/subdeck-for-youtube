@@ -141,7 +141,7 @@ jobs:
         tar -czf ${{ matrix.artifact_name }} youtube-dashboard
     
     - name: Upload artifact
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v5
       with:
         name: ${{ matrix.name }}
         path: ${{ matrix.artifact_name }}
