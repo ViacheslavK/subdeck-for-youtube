@@ -2,7 +2,7 @@
 -r requirements.txt
 
 # Тестирование
-pytest==7.4.3
+pytest==9.0.3
 pytest-cov==4.1.0
 pytest-mock==3.12.0
 
@@ -11,5 +11,5 @@ responses==0.24.1
 
 # Линтеры и форматтеры (опционально)
 flake8==6.1.0
-black==25.9.0
+black==26.10.1
 mypy==1.18.2
